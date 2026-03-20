@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Focus </title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h1 class="logo">Focus</h1>
+    <nav>
+        <button onclick="mostrar('home')">Home</button>
+        <button onclick="mostrar('problema')">Problema</button>
+        <button onclick="mostrar('solucao')">Solução</button>
+        <button onclick="mostrar('publico')">Público</button>
+        <button onclick="mostrar('mercado')">Mercado</button>
+        <button onclick="mostrar('software')">Software</button>
+    </nav>
+</header>
+
+<div class="container">
+
+  <!-- HOME -->
+  <div id="home" class="secao ativa">
+    <h2>TCC - Focus</h2>
+    <p>Este projeto apresenta um aplicativo mobile que utiliza mecânicas de jogos
+    para incentivar usuários a completarem tarefas e criarem hábitos positivos.</p>
+    <p>Tema: Gamificação para produtividade e hábitos</p>
+    <ul>
+      <li><strong>Assunto:</strong> Uso de mecânicas de jogos (pontos, níveis, ranking e conquistas) para incentivar usuários a completarem tarefas e criarem hábitos positivos.</li>
+      <li><strong>Problema:</strong> Muitas pessoas têm dificuldade em manter disciplina em tarefas diárias como estudar, treinar ou organizar a rotina.</li>
+      <li><strong>Possíveis soluções:</strong> Criar um sistema gamificado onde o usuário:
+        <ul>
+          <li>adiciona tarefas diárias</li>
+          <li>ganha XP (experiência) ao completar tarefas</li>
+          <li>sobe de nível</li>
+          <li>participa de ranking com outros usuários</li>
+          <li>desbloqueia conquistas e medalhas</li>
+        </ul>
+        Isso aumenta a motivação através da competição.
+      </li>
+      <li><strong>Mercado:</strong> Já existem apps com ideias parecidas como o Habitica e o Duolingo, mostrando que existe demanda por aplicativos que utilizam gamificação.</li>
+    </ul>
+  </div>
+
+  <!-- PROBLEMA DESENVOLVIDO -->
+  <div id="problema" class="secao">
+    <h2>O Problema</h2>
+    <p>Muitas pessoas apresentam dificuldade em manter disciplina e constância em tarefas diárias, 
+    como estudar, treinar ou organizar a rotina. Essa dificuldade é ainda maior quando não existe 
+    um sistema de acompanhamento ou recompensas que estimule a realização das atividades.</p>
+
+    <p>Além disso, a ausência de motivação leva à procrastinação e à sensação de frustração, 
+    impactando diretamente a produtividade e o desenvolvimento pessoal. Muitas vezes, 
+    mesmo com metas definidas, os usuários desistem rapidamente devido à falta de feedback 
+    imediato e de incentivos claros.</p>
+
+    <p>Outro aspecto importante é que tarefas repetitivas e rotineiras podem se tornar monótonas 
+    sem um elemento lúdico ou competitivo. Isso faz com que a disciplina dependa exclusivamente 
+    da força de vontade individual, que é limitada e instável ao longo do tempo.</p>
+
+    <p>Portanto, o problema central que este projeto busca resolver é: <strong>como aumentar a motivação, 
+    engajamento e consistência dos usuários na execução de tarefas diárias e na criação de hábitos positivos</strong>, 
+    de forma que seja sustentável, mensurável e atraente.</p>
+  </div>
+
+  <!-- SOLUÇÃO -->
+  <div id="solucao" class="secao">
+    <h2>A Solução</h2>
+    <p>O sistema gamificado permite ao usuário:</p>
+    <ul class="lista-solucao">
+      <li>Adicionar tarefas diárias</li>
+      <li>Ganhar XP (experiência) ao completar tarefas</li>
+      <li>Subir de nível</li>
+      <li>Desbloquear conquistas</li>
+      <li>Ranking entre usuários</li>
+    </ul>
+    <p>Isso aumenta a motivação através da competição e recompensas, tornando a rotina mais divertida e engajante.</p>
+
+    <div class="cards">
+      <div class="card">⭐ Sistema de XP</div>
+      <div class="card">📈 Evolução de Nível</div>
+      <div class="card">🏆 Conquistas</div>
+      <div class="card">🥇 Ranking</div>
+    </div>
+  </div>
+
+  <!-- PÚBLICO -->
+  <div id="publico" class="secao">
+    <h2>Público-Alvo</h2>
+    <ul>
+      <li>Jovens e estudantes</li>
+      <li>Pessoas que querem melhorar produtividade/desenvolvimento pessoal</li>
+    </ul>
+    <h3>Interesses</h3>
+    <ul>
+      <li>Jogos</li>
+      <li>Desafios</li>
+      <li>Evolução pessoal</li>
+      <li>Competição entre amigos/colegas</li>
+    </ul>
+    <h3>Localização</h3>
+    <p>Macrorregião: Brasil (com foco inicial em estudantes da região de Taboão da Serra e Grande São Paulo).</p>
+  </div>
+
+  <!-- MERCADO -->
+  <div id="mercado" class="secao">
+    <h2>Mercado e Concorrência</h2>
+    <p>Já existem aplicativos com ideias semelhantes, como Habitica e Duolingo,
+    mostrando demanda por apps que utilizam gamificação.</p>
+    <h3>Concorrência Direta</h3>
+    <ul>
+      <li>Apps como Habitica que transformam tarefas em jogo</li>
+    </ul>
+    <h3>Concorrência Indireta</h3>
+    <ul>
+      <li>Aplicativos de produtividade como Todoist e Trello</li>
+    </ul>
+  </div>
+
+  <!-- SOFTWARE -->
+  <div id="software" class="secao">
+    <h2>Software</h2>
+    <p><strong>Tipo de software:</strong> Aplicativo mobile</p>
+    <h3>Funcionalidades</h3>
+    <ul>
+      <li>Cadastro de usuário</li>
+      <li>Criação de tarefas</li>
+      <li>Sistema de XP e níveis</li>
+      <li>Ranking entre usuários</li>
+      <li>Conquistas e medalhas</li>
+      <li>Estatísticas de progresso</li>
+    </ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
